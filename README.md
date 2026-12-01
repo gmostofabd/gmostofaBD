@@ -6,18 +6,16 @@
 
 <hr/>
 
-
 <div align="center">
 
 # Golam Mostofa
 
 ### `gmostofaBD` · Electronics · Embedded Systems · IoT · Open Hardware · STEAM Education
 
-
-
 </div>
 
 ---
+
 
 ## 👋 About Me
 
@@ -31,25 +29,9 @@ I enjoy taking an idea from:
 
 > **Build practical systems. Document the knowledge. Open the technology. Educate the next generation.**
 
----
-
-## 🧭 My Competency Map
-
-| Area | Competencies |
-|---|---|
-| 🔌 **Embedded Systems** | C/C++, firmware, microcontrollers, peripherals, real-time systems |
-| 🧠 **Microcontrollers** | 8051, AVR, PIC, Arduino, ESP8266, ESP32 |
-| 🌐 **IoT & Connectivity** | MQTT, REST APIs, JSON, web servers, OTA, dashboards |
-| ⚡ **Electronics** | Sensors, actuators, analog/digital electronics, instrumentation |
-| 🧩 **PCB & Hardware** | Schematics, PCB design, prototyping, open hardware |
-| 🤖 **Automation & Robotics** | Control systems, motors, sensors, automation |
-| ☀️ **Energy Systems** | Solar power, battery monitoring, energy management |
-| 🌱 **Smart Agriculture** | Aquaponics, hydroponics, irrigation, environmental monitoring |
-| 🧪 **Simulation** | Proteus, embedded-system simulation and testing |
-| 🎓 **Education** | STEM/STEAM, practical electronics, embedded-system learning |
-| 🌍 **Open Source** | Reusable firmware, hardware resources, documentation and collaboration |
 
 ---
+
 
 # 🚀 Flagship Projects
 
@@ -78,6 +60,7 @@ Modular ESP web dashboard framework with real-time monitoring, device control,, 
 👉 **Explore:** [GitHub Projects](https://github.com/gmostofabd)
 
 ---
+
 
 ## 🧩 OpenIoT Framework
 
@@ -113,7 +96,9 @@ Microcontroller / Peripherals
 
 👉 **Explore:** [GitHub](https://github.com/gmostofabd)
 
+
 ---
+
 
 ## ⚙️ ARDU-8051
 
@@ -140,31 +125,9 @@ An open hardware platform designed to make **8051 microcontroller experimentatio
 🔬 **Research:**
 [ResearchGate](https://www.researchgate.net/)
 
----
-
-# 🔬 Research & Engineering Interests
-
-### Embedded Systems
-
-`Embedded C/C++` · `Firmware` · `MCU Architecture` · `Peripheral Interfacing` · `Distributed Controllers`
-
-### Electronics & Hardware
-
-`Circuit Design` · `PCB Design` · `Sensors` · `Actuators` · `Instrumentation` · `Power Electronics`
-
-### IoT
-
-`ESP32` · `ESP8266` · `MQTT` · `REST` · `JSON` · `Web Servers` · `OTA` · `Cloud Connectivity`
-
-### Smart Systems
-
-`Aquaponics` · `Hydroponics` · `Smart Agriculture` · `Renewable Energy` · `Automation` · `Robotics`
-
-### Engineering Education
-
-`STEM/STEAM` · `Microcontrollers` · `Practical Electronics` · `Proteus` · `Open Educational Hardware`
 
 ---
+
 
 # 📚 Research & Publications
 
@@ -179,101 +142,9 @@ Research and development of an open 8051 learning platform combining classical m
 
 🔧 [Open-source implementation](https://github.com/gmostofabd/ARDU-8051)
 
----
-
-
-
-
-## 🌐 Engineering Portfolio
-
-My work includes practical projects in:
-
-* Arduino development
-* 8051 / AVR / PIC systems
-* ESP32 / ESP8266 IoT
-* Proteus simulation
-* PCB design
-* Sensors and instrumentation
-* Robotics
-* Automation
-* Smart agriculture
-* Renewable-energy systems
-* Embedded web interfaces
-* Educational electronics
-
-👉 [Visit my portfolio](https://sites.google.com/view/gmostofabd/)
 
 ---
 
-# 🛠️ Technology Stack
-
-<div align="center">
-
-### Languages
-
-`C` `C++` `Assembly` `Python` `JavaScript` `HTML` `CSS`
-
-### Hardware
-
-`ESP32` `ESP8266` `Arduino` `AVR` `8051` `PIC`
-
-### Communication
-
-`I²C` `UART` `SPI` `MQTT` `REST` `JSON`
-
-### Tools
-
-`Arduino IDE` `VS Code` `Git` `GitHub` `Proteus`
-
-### Engineering
-
-`PCB Design` `Circuit Design` `Embedded Firmware` `IoT` `Automation` `Robotics`
-
-</div>
-
----
-
-# 🏗️ How I Build Systems
-
-```text
-                ┌─────────────────────┐
-                │       IDEA          │
-                └──────────┬──────────┘
-                           │
-                           ▼
-                ┌─────────────────────┐
-                │  SYSTEM DESIGN      │
-                │ Hardware + Software │
-                └──────────┬──────────┘
-                           │
-             ┌─────────────┴─────────────┐
-             ▼                           ▼
-      ┌─────────────┐             ┌─────────────┐
-      │   HARDWARE  │             │   FIRMWARE  │
-      │ PCB / MCU   │             │ C / C++     │
-      │ Sensors     │             │ Drivers     │
-      └──────┬──────┘             └──────┬──────┘
-             │                           │
-             └─────────────┬─────────────┘
-                           ▼
-                ┌─────────────────────┐
-                │   CONNECTED SYSTEM  │
-                │ IoT / API / Web     │
-                └──────────┬──────────┘
-                           │
-                           ▼
-                ┌─────────────────────┐
-                │ APPLICATION / UI    │
-                │ Dashboard / Mobile  │
-                └──────────┬──────────┘
-                           │
-                           ▼
-                ┌─────────────────────┐
-                │   REAL-WORLD USE    │
-                └─────────────────────┘
-```
-
----
 
 # 🌍 Open Source Philosophy
 
@@ -293,9 +164,12 @@ My repositories aim to make practical engineering resources available through:
 * 🎓 Educational examples
 * 🌐 IoT systems
 
+
 ---
 
+
 # 🎯 Current Focus
+
 
 ### 🌱 SAOS
 
@@ -313,9 +187,12 @@ My repositories aim to make practical engineering resources available through:
 
 **Practical electronics, simulation and learning resources**
 
+
 ---
 
+
 # 🤝 Collaboration
+
 
 I am interested in collaborating on:
 
@@ -335,7 +212,9 @@ If a project is useful to you:
 
 **⭐ Star · 🍴 Fork · 🐛 Report · 🔧 Contribute · 📢 Share**
 
+
 ---
+
 
 # 🌐 Connect With Me
 
@@ -347,51 +226,8 @@ If a project is useful to you:
 | 🌐 Website      | [gmostofaBD](https://sites.google.com/view/gmostofabd/)  |
 | 📌 Pinterest    | [@gmostofabd0](https://www.pinterest.com/gmostofabd0/)   |
 
----
-
-# 🌟 Vision
-
-```text
-       OPEN HARDWARE
-             +
-      EMBEDDED SOFTWARE
-             +
-             IoT
-             +
-      RENEWABLE ENERGY
-             +
-        SMART SYSTEMS
-             +
-   ENGINEERING EDUCATION
-             │
-             ▼
-    PRACTICAL OPEN TECHNOLOGY
-```
-
-> **One professional identity. Multiple platforms. Shared knowledge. Real-world impact.**
 
 ---
-
-<div align="center">
-
-## ⚡ Hardware → Firmware → IoT → Intelligence → Real World
-
-### **Golam Mostofa · gmostofaBD**
-
-*Building practical systems. Sharing engineering knowledge.*
-
-</div>
-added a mosfet driver part and a transformer as well. 🤖🔧
-
----
-
-### :star: [**Add New Libraries to Proteus**](https://gmostofabd.github.io/Proteus-Libraries/)
-
-A collection of **Proteus Simulation Models**, **PCB Footprints**, and **3D Models** for common devices not included in the default software. Enhance your design with essential components and improve your simulation accuracy. 🌟
-
----
-
-
 
 ### :rocket: [**Technocraphy BD**](https://github.com/technocraphybd)
 
@@ -400,7 +236,6 @@ Promotes STEAM education in Bangladesh with engaging learning experiences in rob
 ---
 
 <br>
-
 ###  My Attachments:
 
 **Engineer [@IUT](https://www.iutoic-dhaka.edu/) | Designer @melabBD | Educator @TechnocraphyBD**
@@ -409,14 +244,12 @@ Promotes STEAM education in Bangladesh with engaging learning experiences in rob
 <br>
 
 
-
 ###  👨‍💻  **Check Out My Projects**
 - [Discover My Work](https://sites.google.com/view/gmostofabd/projects/)
 -  [https://sites.google.com/view/gmostofabd/projects/](https://sites.google.com/view/gmostofabd/projects?authuser=0)
 
 <br>
 <hr/>
-<br>
 
 ### 🐍 **My Contributions**
 - **GitHub Tutorials**: Extensive tutorials on Embedded Systems, Robotics, and more.
